@@ -11,7 +11,11 @@ public class SepedaMotor {
         return merk;
     }
 
-    public long Harga(long hargaMotor) {
-        return harga = hargaMotor;
+    public void setHarga(int hargaMotor){
+        harga = hargaMotor;
+    }
+
+    public long getHarga() {
+        return harga;
     }
 }

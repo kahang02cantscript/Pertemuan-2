@@ -4,6 +4,6 @@ public class Main {
         SepedaMotor motor = new SepedaMotor();
         motor.setMerk("Yamaha");
         System.out.println("Motor ini bermerk " + motor.getMerk());
-        System.out.println("Motor ini berharga " + motor.Harga(1100000000));
+        System.out.println("Motor ini berharga " + motor.harga(1100000000));
     }
 }
